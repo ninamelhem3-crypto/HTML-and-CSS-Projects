@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nina's Coffee Corner</title>
+<link rel="stylesheet"
+href="https://fonts.googleapis.com/css2?family=DM+Sans&family=Playfair+Display:wght@700&display=swap">
+
+<style>
+body {
+margin: 0;
+padding: 48px 24px;
+background-color: #f8eee3;
+color: #40281f;
+font-family: "DM Sans", sans-serif;
+text-align: center;
+}
+
+h1 {
+font-family: "Playfair Display", Georgia, serif;
+}
+
+.coffee-photo {
+display: block;
+width: 100%;
+max-width: 360px;
+height: 260px;
+object-fit: cover;
+margin: 24px auto;
+border-radius: 16px;
+transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.coffee-photo:hover {
+transform: scale(1.06) rotate(-3deg);
+filter: brightness(1.12);
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Nina's Coffee Corner</h1>
+<p>Today's special is a warm vanilla latte.</p>
+<img class="coffee-photo" src="coffee.jpg" alt="A cup of coffee">
+</main>
+</body>
+</html>
